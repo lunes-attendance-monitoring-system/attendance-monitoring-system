@@ -1,0 +1,4 @@
+git config user.name
+git add ngalan-part.txt
+git commit -m "martelnexeil"
+git push origin experimental
