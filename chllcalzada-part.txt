@@ -1,0 +1,7 @@
+git add chllcalzada-part.txt &&
+git commit -m "Add Chllcalzada's part" &&
+git push origin experimental &&
+git switch main &&
+git merge experimental &&
+git push origin main &&
+git switch experimental
