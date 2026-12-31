@@ -1,0 +1,4 @@
+git status
+git add ngalan-part.txt
+git commit -m "Add (vinzsubingsubing)'s part"
+git push origin experimental
