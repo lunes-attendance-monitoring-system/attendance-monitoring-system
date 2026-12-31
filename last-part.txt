@@ -1,0 +1,6 @@
+git config user.name "ememepe38"
+git config user.email "ememepe38@gmail.com"
+git add chllcalzada-part.txt
+git commit -m "Add Chllcalzada's part"
+git push origin experimental
+git log --oneline --format="%h %an - %s"
